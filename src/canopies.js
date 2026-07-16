@@ -1,65 +1,65 @@
 export const canopyImages = {
-  spain: {
+  "cs-foundation": {
     src: "./canopies/spain-canopy.webp",
-    alt: "Photorealistic Spanish canopy with terracotta tiles, carved timber and azulejo details"
+    alt: "Retro-futuristic computer laboratory canopy"
   },
-  england: {
+  "deep-learning": {
     src: "./canopies/england-canopy.webp",
-    alt: "Photorealistic English Victorian railway canopy in iron and ribbed glass"
+    alt: "Modern technology office canopy"
   },
-  france: {
+  "llm-era": {
     src: "./canopies/france-canopy.webp",
-    alt: "Photorealistic French Belle Époque canopy in patinated metal and amber glass"
+    alt: "Futuristic data center canopy"
   },
-  argentina: {
+  "china-ai": {
     src: "./canopies/argentina-canopy.webp",
-    alt: "Photorealistic Buenos Aires canopy with corrugated zinc and fileteado ironwork"
+    alt: "Chinese technology campus canopy"
   }
 };
 
 export const wallImages = {
-  spain: {
-    src: "./walls/spain-wall-windows-v2.webp",
-    alt: "Sharp Spanish lime-plaster facade with a centered pair of arched iron-grille windows"
+  "cs-foundation": {
+    src: "./walls/cs-foundation-wall.webp",
+    alt: "1960s computer laboratory with mainframes and magnetic tape drives"
   },
-  england: {
-    src: "./walls/england-wall-windows-v2.webp",
-    alt: "Sharp soot-darkened English brick facade with three centered bottle-green sash windows"
+  "deep-learning": {
+    src: "./walls/deep-learning-wall.webp",
+    alt: "Modern Silicon Valley technology office with neural network diagrams"
   },
-  france: {
-    src: "./walls/france-wall-windows-v2.webp",
-    alt: "Sharp Parisian limestone facade with one large centered Art Nouveau casement window"
+  "llm-era": {
+    src: "./walls/llm-era-wall.webp",
+    alt: "Ultra-modern data center with purple LED displays and server corridors"
   },
-  argentina: {
-    src: "./walls/argentina-wall-windows-v2.webp",
-    alt: "Sharp weathered Buenos Aires facade with a centered pair of turquoise shuttered windows"
+  "china-ai": {
+    src: "./walls/china-ai-wall.webp",
+    alt: "Chinese technology park blending modern glass architecture and traditional rooflines"
   }
 };
 
 export const skyImages = {
-  spain: {
-    src: "./skies/spain-sky.webp",
-    alt: "Warm late-afternoon Mediterranean sky"
+  "cs-foundation": {
+    src: "./skies/cs-foundation-sky.webp",
+    alt: "Cool blue-green atmospheric computer laboratory ceiling"
   },
-  england: {
-    src: "./skies/england-sky.webp",
-    alt: "Silver English sky with layered clouds after rain"
+  "deep-learning": {
+    src: "./skies/deep-learning-sky.webp",
+    alt: "Bright blue technology campus sky over Silicon Valley"
   },
-  france: {
-    src: "./skies/france-sky.webp",
-    alt: "Soft blue-grey Parisian evening sky"
+  "llm-era": {
+    src: "./skies/llm-era-sky.webp",
+    alt: "Soft violet and white futuristic data center atmosphere"
   },
-  argentina: {
-    src: "./skies/argentina-sky.webp",
-    alt: "Expansive late-afternoon Buenos Aires sky"
+  "china-ai": {
+    src: "./skies/china-ai-sky.webp",
+    alt: "Bright blue sky with white clouds above a Chinese technology campus"
   }
 };
 
 export const plasterImages = {
-  spain: { src: "./plaster/spain-plaster.webp" },
-  england: { src: "./plaster/england-plaster.webp" },
-  france: { src: "./plaster/france-plaster.webp" },
-  argentina: { src: "./plaster/argentina-plaster.webp" }
+  "cs-foundation": { src: "./plaster/spain-plaster.webp" },
+  "deep-learning": { src: "./plaster/england-plaster.webp" },
+  "llm-era": { src: "./plaster/france-plaster.webp" },
+  "china-ai": { src: "./plaster/argentina-plaster.webp" }
 };
 
 [canopyImages, wallImages, skyImages, plasterImages].flatMap((collection) => Object.values(collection)).forEach(({ src }) => {
